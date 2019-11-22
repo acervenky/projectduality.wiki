@@ -1,21 +1,27 @@
 ![](https://live.staticflickr.com/65535/49103448476_88984ab422_b.jpg)
 
-## Supported Devices : 
-|    Device     |    Mixer    |   Status  | Maintainer | Link   |
-| ------------- | ---------- |-----------|---------|---------|
-| Essential Phone  | Tasha |Working|acervenky|[XDA](https://forum.xda-developers.com/essential-phone/themes/magisk-stereo-speaker-mod-essential-t3863403)|
-| Mi 8  | Tavil |Working|acervenky|[XDA](https://forum.xda-developers.com/mi-8/themes/mod-speaker-headphones-volume-boost-t3828314)|
-| Mi 9  | Tavil |Working|Cr0wTom|[Git](https://github.com/Cr0wTom/Xiaomi-Mi9-Stereo-Mod)|
-| Mi Mix 3  | Tavil |Working|nukeclears|[XDA](https://forum.xda-developers.com/mi-mix-3/themes/magisk-stereo-speaker-mod-mix-3-t3900580)|
-| Nubia Z20  | Tavil |Working|acervenky|[XDA](https://forum.xda-developers.com/nubia-z20/themes/magisk-dual-speaker-mod-nubia-z20-t4007037)|
-| Oneplus 3  | Tasha |Working|acervenky|[XDA](https://forum.xda-developers.com/showpost.php?p=78901649&postcount=477)|
-| Oneplus 3T  | Tasha |Working|acervenky|[XDA](https://forum.xda-developers.com/showpost.php?p=78901649&postcount=477)|
-| Oneplus 5  | Tasha |Working|acervenky|[XDA](https://forum.xda-developers.com/showpost.php?p=78901649&postcount=477)|
-| Oneplus 5T  | Tasha |Working|acervenky|[XDA](https://forum.xda-developers.com/showpost.php?p=78901649&postcount=477)|
-| Oneplus 6  | Tavil |Working|acervenky|[XDA](https://forum.xda-developers.com/oneplus-6/themes/magisk-stereo-speaker-mod-oneplus-6-t3814512)|
-| Oneplus 6T  | Tavil |Working|acervenky|[XDA](https://forum.xda-developers.com/oneplus-6t/themes/magisk-stereo-speaker-mod-oneplus-6t-t3860041)|
-| Realme 3 Pro  | cust_18621 |Working|acervenky|[XDA](https://forum.xda-developers.com/realme-3-pro/themes/mod-dual-speaker-mod-realme-3-pro-t3942758)|
-| Realme 5 Pro | cust_19691 |Working|acervenky|[XDA](https://forum.xda-developers.com/realme-5-pro/themes/mod-dual-speaker-mod-realme-5-pro-t3982859)|
-| Realme X | cust_18041 |Working|acervenky|[XDA](https://forum.xda-developers.com/realme-x/themes/mod-dual-speaker-mod-realme-x-t3960438)|
-| Realme XT | cust_19651 |Working|acervenky|[XDA](https://forum.xda-developers.com/realme-x/themes/mod-dual-speaker-mod-realme-x-t3960438)|
-| Redmi K20 Pro | Tavil |Working|acervenky|[XDA](https://forum.xda-developers.com/k20-pro/themes/magisk-dual-speaker-mod-redmi-k20-pro-t3952416)|
+## Description : 
+The sole aim of Project Duality is to make the process of patching mixer files easier, the script is based on python and does not require any additional libraries.
+Some of the mods that can be achieved by patching mixer files : 
+* Dual Speaker 
+* Speaker Volume Boost 
+* Earpiece Volume Boost
+* Headphone Volume Boost
+
+## Pre-requisites : 
+Python 3.7.x
+
+## Instructions : 
+1. Extract the mixer files from your device (/system/vendor/etc)
+2. Drag and drop the mixer files on the script
+3. Follow the displayed instructions 
+4. Place the modified mixer in the magisk template zip (system/vendor/etc)
+5. Flash the module via magisk
+6. Reboot
+
+## List Of Supported Devices : 
+[Supported Devices](https://github.com/acervenky/projectduality/wiki/Supported-Devices)
+
+## Patching Failed? : 
+[Troubleshoot](https://github.com/acervenky/projectduality/wiki/Troubleshoot)
+
