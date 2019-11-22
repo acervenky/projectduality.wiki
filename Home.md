@@ -13,6 +13,7 @@ Python 3.7.x
 
 ## Downloads : 
 [Script](https://androidfilehost.com/?fid=4349826312261640534)
+
 [Magisk Template](https://androidfilehost.com/?fid=4349826312261640527)
 
 ## Instructions : 
