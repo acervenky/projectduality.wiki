@@ -1,6 +1,7 @@
 |    Device     |    Mixer    |   Status  | Maintainer | Link   |
 | ------------- | ---------- |-----------|---------|---------|
 | Essential Phone  | Tasha |Working|acervenky|[XDA](https://forum.xda-developers.com/essential-phone/themes/magisk-stereo-speaker-mod-essential-t3863403)|
+| LG G7 | Tavil |Working|acervenky|[XDA](https://forum.xda-developers.com/lg-g7-thinq/themes/magisk-dual-speaker-mod-lg-g7-t4038649)|
 | Mi 8  | Tavil |Working|acervenky|[XDA](https://forum.xda-developers.com/mi-8/themes/mod-speaker-headphones-volume-boost-t3828314)|
 | Mi 9  | Tavil |Working|Cr0wTom|[Git](https://github.com/Cr0wTom/Xiaomi-Mi9-Stereo-Mod)|
 | Mi Mix 3  | Tavil |Working|nukeclears|[XDA](https://forum.xda-developers.com/mi-mix-3/themes/magisk-stereo-speaker-mod-mix-3-t3900580)|
